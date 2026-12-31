@@ -4,7 +4,7 @@
 </div>
 
 ## Who am I?
-[Website](https://crislzy.xyz) · [Email](mailto:me@crislzy.xyz)
+[Website](https://crislzy.xyz) · [Bluesky](https://bsky.app/profile/crislzy.xyz) · [Email](mailto:me@crislzy.xyz)
 
 Hey, I'm Cris! I'm a teen developer from Romania and a [Hack Club](https://hackclub.com) member. I usually make random projects which are mostly websites and Discord/Slack bots. I also enjoy self-hosting once in a while.
 
@@ -22,4 +22,5 @@ Here, you will find actually useful and cool projects but you will also find ran
 ![Hackatime stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=22875&api_domain=hackatime.hackclub.com&theme=transparent&hide_title=true&hide_border=true&layout=default&cache_seconds=0&langs_count=8)
 [![GitHub Streak](https://streak-stats.demolab.com?user=crislazy&theme=transparent&hide_border=true)](https://git.io/streak-stats)
 
+[![](https://komarev.com/ghpvc/?username=crislazy&icon=0)](https://visitcount.itsvg.in)
 > Thanks for reading my README :)
